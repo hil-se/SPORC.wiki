@@ -22,6 +22,22 @@ Use $ spack find py-(package_name) to find the package/dependency name. And add
 ## Spack Load
 Spack greatly simplifies handling dependencies. The loading of a package with the spack load command will also load all of the packages dependencies. The spack load command uses the syntax:  $ spack load packagename
 
+# Creating a job
+
+The typical way of creating a job is to write a submission script. A submission script is a shell script, e.g. a Bash script, whose comments, if they are prefixed with SBATCH, are understood by Slurm as parameters describing resource requests and other submissions options. A list of basic sbatch commands can be found on our Slurm Basic Commands page. A complete list of sbatch commands is available in the Slurm sbatch documentation and the manual page for sbatch.
+
+Cancelling jobs
+     `_scancel job_id[_array_id]_`
+
+# Submitting a job
+## Using sinteractive
+* sinteractive allows a user to submit a job that can be interacted with while running.
+* In your terminal:    $ sinteractive     
+* You will be prompted with several questions about your job(Account name, memory required, time required), answer them to submit your job.     
+* Your job will be submitted and you should be granted an interactive batch session         
+* If you receive an error regarding an inability to display, you need to enable x11 forwarding, or follow the next set of commands
+* When you are done with your sinteractive session make sure to exit to free up those resources! Simply type exit or logout into the terminal;
+
 
 
 
