@@ -32,7 +32,7 @@ Cancelling jobs
 # Submitting a job
 ## Using sinteractive
 * sinteractive allows a user to submit a job that can be interacted with while running.
-* In your terminal:    $ sinteractive     
+* In your terminal:    `sinteractive`     
 * You will be prompted with several questions about your job(Account name, memory required, time required), answer them to submit your job.     
 * Your job will be submitted and you should be granted an interactive batch session         
 * If you receive an error regarding an inability to display, you need to enable x11 forwarding, or follow the next set of commands
