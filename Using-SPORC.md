@@ -38,6 +38,16 @@ Cancelling jobs
 * If you receive an error regarding an inability to display, you need to enable x11 forwarding, or follow the next set of commands
 * When you are done with your sinteractive session make sure to exit to free up those resources! Simply type exit or logout into the terminal;
 
+## Using Slurm
+Slurm is a resource manager and job scheduler designed to do just that, and much more.
+`sinfo` lists the partitions that are available
+`squeue` command shows the list of jobs which are currently running
+`sbatch` submission_file-name.sh
+
+Complete slurm documentation can be found here: https://wiki.rit.edu/display/rc/Slurm+Quick+Start+Tutorial
+
+
+
 
 
 
